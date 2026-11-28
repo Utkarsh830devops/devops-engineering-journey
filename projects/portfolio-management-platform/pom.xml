@@ -89,5 +89,18 @@
     </profile>
 
 </profiles>
+<distributionManagement>
+
+    <repository>
+
+        <id>nexus-releases</id>
+
+        <url>
+            http://nexus.company.com/repository/maven-releases/
+        </url>
+
+    </repository>
+
+</distributionManagement>
 
 </project>
