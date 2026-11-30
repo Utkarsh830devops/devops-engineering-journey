@@ -93,14 +93,23 @@
 
     <repository>
 
-        <id>nexus-releases</id>
+        <id>UT_Maven-Releases</id>
 
         <url>
-            http://nexus.company.com/repository/maven-releases/
+		http://192.168.56.10:8081/repository/UT_Maven-Releases/
         </url>
 
     </repository>
 
-</distributionManagement>
+    <snapshotRepository>
 
+        <id>ut-maven-snapshots</id>
+
+        <url>
+		http://192.168.56.10:8081/repository/ut-maven-snapshots/
+        </url>
+
+    </snapshotRepository>
+
+</distributionManagement>
 </project>
