@@ -1,0 +1,31 @@
+pipeline{
+    agent any
+    tools {
+        maven 'Maven 3.6.3'
+    }
+    stages {
+        stage "checkout" {
+            steps {
+                git branch: 'main',
+                url: 'https://github.com/Utkarsh830devops/devops-engineering-journey.git'
+
+            }
+        }
+        stage "Build" {
+            steps {
+                 sh 'mvn -f /projects/portfolio-management-platform/pom.xml clean package'
+            }
+        }
+        stage "Nexus Delpoy" {
+            steps {
+                 sh 'mvn -f /projects/portfolio-management-platform/pom.xml deploy'
+            }
+        }
+        stage "Docker Build" {
+            steps {
+                sh 'docker build -t portfolio-service:latest /projects/portfolio-management-platform/services/portfolio-services'
+            }
+        }
+    }
+
+}
