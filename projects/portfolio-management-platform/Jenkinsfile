@@ -32,9 +32,8 @@ pipeline{
         -t portfolio-service:${BUILD_NUMBER} \
         services/portfolio-services
         '''
-
+            }
     }
 
-    }
-
+}
 }
