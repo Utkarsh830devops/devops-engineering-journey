@@ -1,5 +1,7 @@
 pipeline{
-    agent any
+    agent {
+       label 'ubuntu'
+}
     tools {
         maven 'Maven3'
     }
@@ -21,6 +23,17 @@ pipeline{
                  sh 'mvn -f projects/portfolio-management-platform/pom.xml deploy'
             }
         }
+        stage('Docker Build') {
+
+           steps {
+
+        sh '''
+        docker build \
+        -t portfolio-service:${BUILD_NUMBER} \
+        services/portfolio-services
+        '''
+
+    }
 
     }
 
