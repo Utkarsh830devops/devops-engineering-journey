@@ -1,0 +1,152 @@
+<!DOCTYPE html>
+<html>
+
+<head>
+
+    <title>Portfolio Management Platform</title>
+
+    <style>
+
+        body{
+            font-family:Arial,sans-serif;
+            margin:0;
+            background:#f5f7fb;
+        }
+
+        .header{
+            background:#1e3a8a;
+            color:white;
+            padding:20px;
+            text-align:center;
+        }
+
+        .container{
+            width:90%;
+            margin:30px auto;
+        }
+
+        .cards{
+            display:flex;
+            flex-wrap:wrap;
+            gap:20px;
+        }
+
+        .card{
+
+            flex:1;
+            min-width:250px;
+
+            background:white;
+
+            padding:20px;
+
+            border-radius:10px;
+
+            box-shadow:0px 3px 10px rgba(0,0,0,.15);
+
+        }
+
+        h2{
+            color:#1e3a8a;
+        }
+
+        .status{
+            color:green;
+            font-weight:bold;
+        }
+
+        a{
+
+            display:inline-block;
+
+            margin-top:10px;
+
+            text-decoration:none;
+
+            background:#2563eb;
+
+            color:white;
+
+            padding:10px 15px;
+
+            border-radius:5px;
+
+        }
+
+        a:hover{
+            background:#1d4ed8;
+        }
+
+    </style>
+
+</head>
+
+<body>
+
+<div class="header">
+
+    <h1>🚀 Portfolio Management Platform</h1>
+
+    <p>DevOps Microservices Dashboard</p>
+
+</div>
+
+<div class="container">
+
+    <div class="cards">
+
+        <div class="card">
+
+            <h2>Portfolio Service</h2>
+
+            <p class="status">Running ✅</p>
+
+            <a href="http://192.168.56.10:8085">
+                Open Service
+            </a>
+
+        </div>
+
+        <div class="card">
+
+            <h2>Trade Service</h2>
+
+            <p class="status">Running ✅</p>
+
+            <a href="http://192.168.56.10:8086/trade">
+                Open Service
+            </a>
+
+        </div>
+
+        <div class="card">
+
+            <h2>Client Service</h2>
+
+            <p class="status">Running ✅</p>
+
+            <a href="http://192.168.56.10:8087/client">
+                Open Service
+            </a>
+
+        </div>
+
+        <div class="card">
+
+            <h2>Risk Engine</h2>
+
+            <p class="status">Running ✅</p>
+
+            <a href="http://192.168.56.10:8088/risk">
+                Open Service
+            </a>
+
+        </div>
+
+    </div>
+
+</div>
+
+</body>
+
+</html>
