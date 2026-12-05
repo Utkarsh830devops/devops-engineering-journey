@@ -30,7 +30,7 @@ pipeline{
         sh '''
         docker build \
         -t portfolio-service:${BUILD_NUMBER} \
-        projects/portfolio-managment-platform/services/portfolio-services
+        projects/portfolio-management-platform/services/portfolio-services
         '''
             }
     }
