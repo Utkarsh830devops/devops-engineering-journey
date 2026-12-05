@@ -27,18 +27,41 @@ pipeline{
 
     steps {
 
-        dir('projects/portfolio-management-platform/services') {
+        dir('projects/portfolio-management-platform/services/portfolio-services') {
 
-            sh '''
             docker build -t portfolio-service:${BUILD_NUMBER} .
+      
+        }
+
+    }
+    steps {
+
+        dir('projects/portfolio-management-platform/services/trade-service') 
+
             docker build -t trade-service:${BUILD_NUMBER} .
-            docker build -t client-service:${BUILD_NUMBER} .
-            docker build -t risk-engine:${BUILD_NUMBER} .
-            '''
 
         }
 
     }
+    steps {
+
+        dir('projects/portfolio-management-platform/services/client-service') {
+
+            docker build -t client-service:${BUILD_NUMBER} .
+
+        }
+
+    }
+    steps {
+
+        dir('projects/portfolio-management-platform/services/risk-engine') {
+
+            docker build -t risk-engine:${BUILD_NUMBER} .
+
+        }
+
+    }
+
 
 }
 stage('Docker Run') {
