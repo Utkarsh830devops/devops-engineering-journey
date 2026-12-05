@@ -25,15 +25,33 @@ pipeline{
         }
         stage('Docker Build') {
 
-           steps {
+    steps {
+
+        dir('projects/portfolio-management-platform/services/portfolio-services') {
+
+            sh '''
+            docker build -t portfolio-service:${BUILD_NUMBER} .
+            '''
+
+        }
+
+    }
+
+}
+stage('Docker Run') {
+
+    steps {
 
         sh '''
-        docker build \
-        -t portfolio-service:${BUILD_NUMBER} \
-        projects/portfolio-management-platform/services/portfolio-services
+        docker rm -f portfolio-service || true
+
+        docker run -d \
+        --name portfolio-service \
+        -p 8085:8080 \
+        portfolio-service:${BUILD_NUMBER}
         '''
-            }
     }
+}
 
 }
 }
