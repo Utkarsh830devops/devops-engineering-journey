@@ -32,27 +32,17 @@ pipeline{
             sh 'docker build -t portfolio-services:${BUILD_NUMBER} .'
       
         }
-
-    }
-    steps {
-
         dir('projects/portfolio-management-platform/services/trade-service') { 
 
             sh 'docker build -t trade-service:${BUILD_NUMBER} .'
 
         }
 
-    }
-    steps {
-
         dir('projects/portfolio-management-platform/services/client-service') {
 
             sh 'docker build -t client-service:${BUILD_NUMBER} .'
 
         }
-
-    }
-    steps {
 
         dir('projects/portfolio-management-platform/services/risk-engine') {
 
