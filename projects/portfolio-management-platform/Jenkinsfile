@@ -36,7 +36,7 @@ pipeline{
     }
     steps {
 
-        dir('projects/portfolio-management-platform/services/trade-service') 
+        dir('projects/portfolio-management-platform/services/trade-service') { 
 
             docker build -t trade-service:${BUILD_NUMBER} .
 
