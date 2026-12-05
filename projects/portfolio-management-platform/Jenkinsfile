@@ -29,7 +29,7 @@ pipeline{
 
         dir('projects/portfolio-management-platform/services/portfolio-services') {
 
-            docker build -t portfolio-services:${BUILD_NUMBER} .
+            sh 'docker build -t portfolio-services:${BUILD_NUMBER} .'
       
         }
 
@@ -38,7 +38,7 @@ pipeline{
 
         dir('projects/portfolio-management-platform/services/trade-service') { 
 
-            docker build -t trade-service:${BUILD_NUMBER} .
+            sh 'docker build -t trade-service:${BUILD_NUMBER} .'
 
         }
 
@@ -47,7 +47,7 @@ pipeline{
 
         dir('projects/portfolio-management-platform/services/client-service') {
 
-            docker build -t client-service:${BUILD_NUMBER} .
+            sh 'docker build -t client-service:${BUILD_NUMBER} .'
 
         }
 
@@ -56,7 +56,7 @@ pipeline{
 
         dir('projects/portfolio-management-platform/services/risk-engine') {
 
-            docker build -t risk-engine:${BUILD_NUMBER} .
+            sh 'docker build -t risk-engine:${BUILD_NUMBER} .'
 
         }
 
