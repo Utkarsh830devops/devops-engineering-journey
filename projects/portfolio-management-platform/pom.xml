@@ -23,7 +23,8 @@
     <modules>
 	<module>services/portfolio-services</module>
         <module>services/trade-service</module>
-        <module>services/client-service</module>
+	<module>services/client-service</module>
+	<module>services/risk-engine</module>
     </modules>
 
     <!-- Centralized Dependency Version Management -->
