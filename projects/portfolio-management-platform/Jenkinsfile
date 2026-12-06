@@ -66,22 +66,22 @@ stage('Docker Run') {
 
         docker run -d \
         --name portfolio-service \
-        -p 8085:8080 \
+        -p 8085:8085 \
         portfolio-service:${BUILD_NUMBER}
         
 	docker run -d \
         --name trade-service \
-        -p 8086:8080 \
+        -p 8086:8086 \
         trade-service:${BUILD_NUMBER}
 
 	docker run -d \
         --name client-service \
-        -p 8087:8080 \
+        -p 8087:8087 \
         client-service:${BUILD_NUMBER}
 
 	docker run -d \
         --name risk-engine \
-        -p 8088:8080 \
+        -p 8088:8088 \
         risk-engine:${BUILD_NUMBER}
 
 	'''
