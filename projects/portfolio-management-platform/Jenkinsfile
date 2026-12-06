@@ -29,24 +29,24 @@ pipeline{
 
         dir('projects/portfolio-management-platform/services/portfolio-services') {
 
-            sh 'docker build -t portfolio-service:${BUILD_NUMBER} .'
+            sh 'docker build --no-cache -t portfolio-service:${BUILD_NUMBER} .'
       
         }
         dir('projects/portfolio-management-platform/services/trade-service') { 
 
-            sh 'docker build -t trade-service:${BUILD_NUMBER} .'
+            sh 'docker build --no-cache -t trade-service:${BUILD_NUMBER} .'
 
         }
 
         dir('projects/portfolio-management-platform/services/client-service') {
 
-            sh 'docker build -t client-service:${BUILD_NUMBER} .'
+            sh 'docker build --no-cache -t client-service:${BUILD_NUMBER} .'
 
         }
 
         dir('projects/portfolio-management-platform/services/risk-engine') {
 
-            sh 'docker build -t risk-engine:${BUILD_NUMBER} .'
+            sh 'docker build --no-cache -t risk-engine:${BUILD_NUMBER} .'
 
         }
 
