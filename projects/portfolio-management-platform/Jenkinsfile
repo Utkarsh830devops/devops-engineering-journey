@@ -29,7 +29,7 @@ pipeline{
 
         dir('projects/portfolio-management-platform/services/portfolio-services') {
 
-            sh 'docker build -t portfolio-services:${BUILD_NUMBER} .'
+            sh 'docker build -t portfolio-service:${BUILD_NUMBER} .'
       
         }
         dir('projects/portfolio-management-platform/services/trade-service') { 
