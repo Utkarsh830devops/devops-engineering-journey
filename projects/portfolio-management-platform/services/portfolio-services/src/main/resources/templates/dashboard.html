@@ -1,0 +1,96 @@
+<!DOCTYPE html>
+
+<html xmlns:th="http://www.thymeleaf.org">
+
+<head>
+
+<title>Portfolio Dashboard</title>
+
+<style>
+
+body{
+font-family:Arial;
+background:#f4f6f9;
+padding:20px;
+}
+
+.card{
+
+background:white;
+
+margin:15px;
+
+padding:20px;
+
+border-radius:10px;
+
+box-shadow:0 2px 10px lightgray;
+
+}
+
+.up{
+color:green;
+font-weight:bold;
+}
+
+.down{
+color:red;
+font-weight:bold;
+}
+
+button{
+
+padding:10px;
+
+background:#2563eb;
+
+color:white;
+
+border:none;
+
+border-radius:5px;
+
+}
+
+</style>
+
+</head>
+
+<body>
+
+<h1>🚀 Portfolio Management Dashboard</h1>
+
+<div
+th:each="service:${services}"
+class="card">
+
+<h2 th:text="${service.name}"></h2>
+
+<p>
+
+Status :
+
+<span
+th:text="${service.status}"
+th:class="${service.status=='UP'} ? 'up':'down'">
+</span>
+
+</p>
+
+<a
+th:href="${service.url}"
+target="_blank">
+
+<button>
+
+Open Service
+
+</button>
+
+</a>
+
+</div>
+
+</body>
+
+</html>
