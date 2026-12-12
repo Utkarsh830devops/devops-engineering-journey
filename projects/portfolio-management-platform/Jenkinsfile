@@ -87,14 +87,7 @@ stage('Docker Run') {
 	'''
     }
 }
-		stage('Debug') {
-    steps {
-        sh '''
-        grep -R "192.168.56" \
-        projects/portfolio-management-platform/services/portfolio-services/src/main/resources/templates/index.html
-        '''
-    }
-}
+		
 
 }
 }
