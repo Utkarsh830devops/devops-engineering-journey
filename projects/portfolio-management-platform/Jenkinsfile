@@ -29,24 +29,24 @@ pipeline{
 
         dir('projects/portfolio-management-platform/services/portfolio-services') {
 
-            sh 'docker build --no-cache -t portfolio-service:${BUILD_NUMBER} .'
+            sh 'docker build --no-cache -t portfolio-service:latest .'
       
         }
         dir('projects/portfolio-management-platform/services/trade-service') { 
 
-            sh 'docker build --no-cache -t trade-service:${BUILD_NUMBER} .'
+            sh 'docker build --no-cache -t trade-service:latest .'
 
         }
 
         dir('projects/portfolio-management-platform/services/client-service') {
 
-            sh 'docker build --no-cache -t client-service:${BUILD_NUMBER} .'
+            sh 'docker build --no-cache -t client-service:latest .'
 
         }
 
         dir('projects/portfolio-management-platform/services/risk-engine') {
 
-            sh 'docker build --no-cache -t risk-engine:${BUILD_NUMBER} .'
+            sh 'docker build --no-cache -t risk-engine:latest .'
 
         }
 
@@ -54,40 +54,22 @@ pipeline{
 
 
 }
-stage('Docker Run') {
+	stage('Docker compose Deploy') {
+          steps {
+            dir('projects/portfolio-managment-platform') {
+              sh '''
+              docker compose down || true
+              docker compose up -d
+              '''
+       }
+     }
+  }
 
+stage('Verify') {
     steps {
-
-        sh '''
-        docker rm -f portfolio-service || true
-        docker rm -f trade-service || true
-        docker rm -f client-service || true
-        docker rm -f risk-engine || true
-
-        docker run -d \
-        --name portfolio-service \
-        -p 8085:8085 \
-        portfolio-service:${BUILD_NUMBER}
-        
-	docker run -d \
-        --name trade-service \
-        -p 8086:8086 \
-        trade-service:${BUILD_NUMBER}
-
-	docker run -d \
-        --name client-service \
-        -p 8087:8087 \
-        client-service:${BUILD_NUMBER}
-
-	docker run -d \
-        --name risk-engine \
-        -p 8088:8088 \
-        risk-engine:${BUILD_NUMBER}
-
-	'''
+        sh 'docker ps'
     }
-}
-		
+}	
 
 }
 }

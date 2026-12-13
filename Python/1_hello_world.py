@@ -1,0 +1,5 @@
+print("This is my first Python program!")
+print("Server Name: GS-App-01")
+print("Envirnment : Production")
+print("CPU Usages : 56%")
+print("Memory Usage: 60%")
