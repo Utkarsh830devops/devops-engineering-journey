@@ -1,94 +1,248 @@
 # 🚀 DevOps Engineering Journey
 
-Welcome to my DevOps learning and hands-on practice repository.
+Welcome to my DevOps learning and hands-on portfolio repository.
 
-This repository serves as a portfolio of my DevOps journey, containing labs, projects, automation scripts, Infrastructure as Code (IaC) examples, CI/CD pipelines, containerization, Kubernetes deployments, cloud infrastructure, and monitoring solutions.
-
-The goal of this repository is to demonstrate practical implementation skills through real-world examples and continuous learning.
+This repository showcases my practical DevOps journey through real-world projects, automation, CI/CD pipelines, containerization, monitoring, and cloud-native technologies.
 
 ---
 
 # 👨‍💻 About Me
 
-Experienced IT professional transitioning into DevOps Engineering with hands-on experience in:
+IT Professional with 6.8 years of experience in Application Support and Production Operations, transitioning into DevOps Engineering.
+Skilled in Linux, Unix, SQL, Jenkins, Git, Docker, CI/CD, Maven, Nexus, Prometheus and Grafana.
+Passionate about DevOps automation, containerization, cloud technologies and continuous learning.
+Building hands-on projects in DevOps, AWS and Kubernetes.
 
-- Linux Administration
+Hands-on experience with:
+- Linux
 - Git & GitHub
-- AWS Cloud
-- Terraform
-- Docker
-- Kubernetes
+- Maven
 - Jenkins
-- CI/CD Pipelines
-- Monitoring & Logging
-- Shell Scripting
-
-This repository documents my practical work and serves as evidence of continuous skill development.
+- Nexus
+- Docker
+- Docker Compose
+- Prometheus
+- Grafana
+- Alertmanager
+- AWS
+- Terraform
+- Kubernetes (Learning)
 
 ---
 
-# 🎯 Repository Objectives
+# 🌟 Featured Project: Portfolio Management Platform
 
-- Learn DevOps concepts through hands-on practice
-- Build production-style infrastructure
-- Automate manual tasks
-- Create reusable Terraform modules
-- Containerize applications
-- Deploy workloads on Kubernetes
-- Build end-to-end CI/CD pipelines
-- Follow Infrastructure as Code (IaC) practices
-- Document lessons learned and troubleshooting steps
+Built an end-to-end DevOps project consisting of multiple Spring Boot microservices and a monitoring stack.
+
+## Microservices
+
+- Portfolio Dashboard
+- Trade Service
+- Client Service
+- Risk Engine
+
+The Portfolio Dashboard displays the health status of all microservices from a single UI.
+
+---
+
+## CI/CD Architecture
+
+```text
+GitHub
+   ↓
+Jenkins Controller
+   ↓
+Jenkins Agent
+   ↓
+Maven Build
+   ↓
+Nexus Deploy
+   ↓
+Docker Build
+   ↓
+Docker Compose Deploy
+```
+
+### Jenkins Pipeline Stages
+
+- Git Checkout
+- Maven Build
+- Nexus Deploy
+- Docker Build
+- Docker Compose Deploy
+
+### Deployment Model
+
+```text
+Jenkins Controller
+        ↓
+Jenkins Agent
+        ↓
+Application Containers
+```
+
+- Jenkins Controller manages pipeline execution.
+- Builds and deployments run on Agent nodes.
+- Application containers run on Agent nodes.
+
+---
+
+## Monitoring & Alerting
+
+Implemented a complete monitoring solution using:
+
+- Spring Boot Actuator
+- Prometheus
+- Grafana
+- Node Exporter
+- Alertmanager
+- Gmail Notifications
+
+### Monitoring Architecture
+
+```text
+Portfolio Services
+        ↓
+Spring Boot Actuator
+        ↓
+Prometheus
+        ↓
+Grafana
+        ↓
+Alertmanager
+        ↓
+Gmail Alerts
+```
+
+### Monitoring Features
+
+✅ Service Health Monitoring
+
+✅ JVM Metrics Monitoring
+
+✅ Infrastructure Monitoring
+
+✅ CPU & Memory Monitoring
+
+✅ Grafana Dashboards
+
+✅ Prometheus Alert Rules
+
+✅ Gmail Alert Notifications
 
 ---
 
 # 🛠 Tech Stack
 
-## Operating Systems
+| Category | Tools |
+|-----------|--------|
+| OS | Linux (Ubuntu) |
+| SCM | Git, GitHub |
+| Build Tool | Maven |
+| CI/CD | Jenkins |
+| Artifact Repository | Nexus |
+| Containers | Docker, Docker Compose |
+| Monitoring | Prometheus, Grafana, Alertmanager, Node Exporter |
+| Cloud | AWS |
+| IaC | Terraform |
+| Orchestration | Kubernetes (Learning) |
 
-- Linux (Ubuntu, CentOS, Amazon Linux)
+---
 
-## Version Control
+# ✅ Learning Progress
 
-- Git
-- GitHub
+## Foundations
 
-## Cloud
-
-- AWS
-
-## Infrastructure as Code
-
-- Terraform
-
-## Configuration Management
-
-- Ansible
-
-## Containers
-
-- Docker
-- Docker Compose
-
-## Container Orchestration
-
-- Kubernetes
-- Helm
+- [x] Linux
+- [x] Bash Scripting
+- [x] Git
+- [x] GitHub
+- [x] Maven
 
 ## CI/CD
 
-- Jenkins
-- GitHub Actions
+- [x] Jenkins
+- [x] Jenkins Controller-Agent Setup
+- [x] Multi-Module Maven Builds
+- [x] Nexus Integration
+- [x] Artifact Management
 
-## Monitoring & Logging
+## Containers
 
-- Prometheus
-- Grafana
-- ELK Stack
+- [x] Docker
+- [x] Docker Images
+- [x] Docker Networking
+- [x] Docker Volumes
+- [x] Dockerfiles
+- [x] Docker Compose
 
-## Scripting
+## Monitoring & Observability
 
-- Bash
-- Python
+- [x] Spring Boot Actuator
+- [x] Prometheus
+- [x] Grafana
+- [x] Node Exporter
+- [x] Alertmanager
+- [x] Gmail Alerting
+
+---
+
+# 🎯 Current Focus
+
+## Kubernetes
+
+- [ ] Kubernetes Architecture
+- [ ] Pods
+- [ ] Deployments
+- [ ] ReplicaSets
+- [ ] Services
+- [ ] Namespaces
+- [ ] ConfigMaps
+- [ ] Secrets
+- [ ] Ingress
+- [ ] Persistent Volumes
+- [ ] Helm
+
+## Cloud & IaC
+
+- [ ] AWS EC2
+- [ ] VPC
+- [ ] Security Groups
+- [ ] Load Balancers
+- [ ] Route53
+- [ ] Terraform on AWS
+
+## Advanced DevOps
+
+- [ ] Kubernetes Monitoring
+- [ ] EFK/ELK Stack
+- [ ] Argo CD
+- [ ] GitOps
+- [ ] AWS EKS
+
+---
+
+# 🎯 Final Architecture Goal
+
+```text
+GitHub
+    ↓
+Jenkins
+    ↓
+Nexus
+    ↓
+Docker
+    ↓
+Kubernetes
+    ↓
+Prometheus
+    ↓
+Grafana
+    ↓
+Alertmanager
+    ↓
+AWS Cloud
+```
 
 ---
 
@@ -97,131 +251,35 @@ This repository documents my practical work and serves as evidence of continuous
 ```text
 devops-engineering-journey/
 │
-├── linux/
-├── git-github/
-├── aws/
-├── terraform/
-├── ansible/
-├── docker/
-├── kubernetes/
-├── jenkins/
-├── monitoring/
-├── projects/
-├── scripts/
-└── interview-notes/
+├── Linux/
+├── Git/
+├── Maven/
+├── Jenkins/
+├── Docker/
+├── Monitoring/
+├── AWS/
+├── Terraform/
+├── Kubernetes/
+├── Projects/
+└── Interview-Notes/
 ```
 
 ---
 
-# 📚 Learning Progress
+# 📈 Key Skills Demonstrated
 
-| Topic | Status |
-|---------|---------|
-| Linux | ✅ In Progress |
-| Git & GitHub | ✅ In Progress |
-| AWS | ✅ In Progress |
-| Terraform | ✅ In Progress |
-| Docker | ✅ In Progress |
-| Kubernetes | ⏳ Planned |
-| Jenkins | ⏳ Planned |
-| Ansible | ⏳ Planned |
-| Monitoring | ⏳ Planned |
-
----
-
-# 🏗 Projects
-
-## Project 1 - AWS Infrastructure using Terraform
-
-**Status:** Planned
-
-Features:
-
-- Custom VPC
-- Public & Private Subnets
-- Security Groups
-- EC2 Instances
-- RDS Database
+- CI/CD Pipeline Implementation
+- Jenkins Controller-Agent Architecture
+- Nexus Artifact Management
+- Docker Containerization
+- Docker Compose Deployments
+- Spring Boot Microservices
+- Application Monitoring
+- Infrastructure Monitoring
+- Alerting and Notifications
+- Production Troubleshooting
+- End-to-End DevOps Automation
 
 ---
 
-## Project 2 - Dockerized Application
-
-**Status:** Planned
-
-Features:
-
-- Custom Docker Image
-- Docker Compose
-- Multi-Container Setup
-
----
-
-## Project 3 - Kubernetes Deployment
-
-**Status:** Planned
-
-Features:
-
-- Deployments
-- Services
-- ConfigMaps
-- Secrets
-- Ingress
-
----
-
-## Project 4 - CI/CD Pipeline
-
-**Status:** Planned
-
-Features:
-
-- GitHub Integration
-- Jenkins Pipeline
-- Docker Build
-- Kubernetes Deployment
-
----
-
-# 📝 Hands-On Labs
-
-This section contains practical labs for:
-
-- Linux Administration
-- Git Workflows
-- AWS Services
-- Terraform Modules
-- Docker
-- Jenkins
-- Kubernetes
-- Monitoring
-
----
-
-# 🚧 Current Focus
-
-Currently working on:
-
-- Terraform Fundamentals
-- AWS Infrastructure Provisioning
-- Terraform Modules
-- Reusable Infrastructure Design
-- DevOps Interview Preparation
-
----
-
-# 📈 GitHub Activity Goal
-
-- Daily learning commits
-- Hands-on infrastructure projects
-- Production-style architecture implementations
-- Continuous repository improvements
-
----
-
-# 🤝 Connect
-
-This repository is actively maintained and continuously updated as part of my DevOps learning journey.
-
-⭐ Feel free to explore the projects and follow my progress.
+⭐ This repository is actively maintained as part of my DevOps learning journey and transition into a DevOps Engineer role.
